@@ -1,0 +1,50 @@
+<resources>
+    <!-- Navigation -->
+    <string name="nav_today">Oggi</string>
+    <string name="nav_calendar">Calendario</string>
+    <string name="nav_settings">Impostazioni</string>
+    <string name="back">Indietro</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Lettura giornaliera</string>
+    <string name="notification_channel_description">Promemoria per leggere ogni giorno i tuoi 5 minuti di vita.</string>
+    <string name="notification_title">I tuoi 5 minuti di vita</string>
+    <string name="notification_text">È ora: apri l\'app e leggi il brano di oggi.</string>
+
+    <!-- Reading -->
+    <string name="reading_number">Lettura %1$d</string>
+    <string name="note_label">Le tue note per oggi</string>
+    <string name="note_hint">Cosa ti ha colpito? Come si confronta con la tua vita?</string>
+    <string name="reading_confirm">Ho letto, vai avanti</string>
+    <string name="reading_completed_today">Hai completato la lettura di oggi. La prossima sarà disponibile domani.</string>
+    <string name="reading_all_completed">Hai completato tutte le letture disponibili. Le nuove compariranno qui.</string>
+    <string name="reading_none">Nessuna lettura disponibile al momento.</string>
+
+    <!-- Calendar -->
+    <string name="calendar_title">Letture passate</string>
+    <string name="calendar_previous_month">Mese precedente</string>
+    <string name="calendar_next_month">Mese successivo</string>
+    <string name="calendar_completed_count">Letture completate: %1$d</string>
+    <string name="calendar_day_completed">%1$s, lettura completata</string>
+    <string name="calendar_day_today">%1$s, oggi</string>
+    <string name="reading_detail_completed_on">Completata il %1$s</string>
+
+    <!-- Settings / onboarding -->
+    <string name="settings_title">Impostazioni</string>
+    <string name="settings_reminder_enabled">Promemoria giornaliero</string>
+    <string name="settings_reminder_time">Orario del promemoria</string>
+    <string name="settings_time_dialog_title">Orario del promemoria</string>
+    <string name="action_ok">OK</string>
+    <string name="action_cancel">Annulla</string>
+    <string name="onboarding_title">Benvenuto</string>
+    <string name="onboarding_description">Ogni giorno riceverai una notifica che ti invita a leggere i tuoi 5 minuti di vita. Scegli l\'orario in cui vuoi riceverla.</string>
+    <string name="onboarding_confirm">Inizia</string>
+
+    <!-- Permissions -->
+    <string name="permission_notifications_title">Notifiche disattivate</string>
+    <string name="permission_notifications_description">Consenti le notifiche per ricevere il promemoria giornaliero.</string>
+    <string name="permission_notifications_action">Consenti</string>
+    <string name="permission_exact_alarm_title">Sveglie esatte disattivate</string>
+    <string name="permission_exact_alarm_description">Senza questo permesso il promemoria potrebbe arrivare con qualche minuto di ritardo.</string>
+    <string name="permission_exact_alarm_action">Apri impostazioni</string>
+</resources>

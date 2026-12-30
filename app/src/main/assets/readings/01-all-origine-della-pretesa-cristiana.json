@@ -1,0 +1,19 @@
+{
+  "id": "all-origine-della-pretesa-cristiana",
+  "title": "All'origine della pretesa cristiana",
+  "author": "Luigi Giussani",
+  "readings": [
+    {
+      "title": "Brano 1 (segnaposto)",
+      "text": "Testo segnaposto: sostituisci questo testo con il primo brano da leggere (circa 5 minuti).\n\nI paragrafi si separano con \\n\\n. L'ordine dei brani nell'elenco è l'ordine di lettura: non riordinare né eliminare brani già pubblicati, aggiungi solo in coda."
+    },
+    {
+      "title": "Brano 2 (segnaposto)",
+      "text": "Testo segnaposto del secondo brano.\n\nQuesto brano compare solo dopo che l'utente ha confermato il primo."
+    },
+    {
+      "title": "Brano 3 (segnaposto)",
+      "text": "Testo segnaposto del terzo brano."
+    }
+  ]
+}
